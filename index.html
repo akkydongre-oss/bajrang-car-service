@@ -1,188 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Book reliable local, outstation and airport taxi service with Bajrang Car Service. Call or WhatsApp Manoj for bookings.">
-<meta name="theme-color" content="#111827">
-<title>Bajrang Car Service | Easy & Reliable Car Booking</title>
-<style>
-:root{--dark:#111827;--yellow:#facc15;--gold:#eab308;--muted:#64748b;--light:#f8fafc;--white:#fff;--green:#15803d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#172033;background:#fff;line-height:1.55}
-a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
-header{background:var(--dark);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #0002}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
-.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.2rem;letter-spacing:.3px}
-.logo{width:42px;height:42px;border-radius:12px;background:var(--yellow);display:grid;place-items:center;color:#111;font-size:22px}
-nav{display:flex;gap:22px;align-items:center;font-size:.95rem}nav a:hover{color:var(--yellow)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:10px;font-weight:800;border:0;cursor:pointer;transition:.2s}
-.btn-yellow{background:var(--yellow);color:#111}.btn-yellow:hover{background:#fde047;transform:translateY(-1px)}
-.btn-dark{background:var(--dark);color:white}.btn-outline{border:1px solid #cbd5e1;background:white;color:var(--dark)}
-.hero{background:linear-gradient(120deg,#111827 0%,#1f2937 60%,#374151 100%);color:white;padding:70px 0 76px;overflow:hidden;position:relative}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.tag{display:inline-block;background:#facc1520;color:var(--yellow);border:1px solid #facc1540;padding:7px 12px;border-radius:999px;font-size:.85rem;font-weight:700}
-h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.08;margin:18px 0;letter-spacing:-1.8px}
-.hero p{color:#d1d5db;font-size:1.1rem;max-width:560px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:25px 0}
-.hero-visual{min-height:270px;display:grid;place-items:center;position:relative}
-.car-art{width:min(100%,520px);max-height:330px;object-fit:contain;filter:drop-shadow(0 22px 20px #0006);border-radius:16px}
-.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px}.stats strong{display:block;font-size:1.25rem;color:var(--yellow)}.stats span{font-size:.85rem;color:#cbd5e1}
-section{padding:68px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:0 0 10px;color:var(--dark)}.section-head p{color:var(--muted);margin:0}
-.services{background:var(--light)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:white;border:1px solid #e2e8f0;border-radius:18px;padding:25px;box-shadow:0 8px 24px #0f172a08}
-.card-icon{font-size:2rem;margin-bottom:12px}.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
-.gallery{background:#fff}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.gallery-item{position:relative;height:260px;margin:0;overflow:hidden;border-radius:16px;background:#e2e8f0;box-shadow:0 10px 28px #0f172a12}
-.gallery-item img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
-.gallery-item:hover img{transform:scale(1.04)}
-.gallery-item figcaption{position:absolute;left:12px;bottom:12px;padding:8px 12px;border-radius:8px;background:#111827d9;color:#fff;font-size:.85rem;font-weight:800}
-.booking{background:#fff}.booking-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
-.booking-info{background:var(--dark);color:white;padding:30px;border-radius:20px}.booking-info h2{font-size:2rem;line-height:1.15;margin:0 0 14px}.booking-info p{color:#cbd5e1}.contact-line{margin-top:22px;padding-top:18px;border-top:1px solid #ffffff25}.contact-line strong{display:block;color:var(--yellow);font-size:1.2rem}
-form{background:white;border:1px solid #e2e8f0;border-radius:20px;padding:28px;box-shadow:0 12px 35px #0f172a0a}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-weight:700;font-size:.9rem}
-input,select,textarea{width:100%;padding:13px 14px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff;color:#111827}
-input:focus,select:focus,textarea:focus{outline:2px solid #facc1580;border-color:#eab308}
-form .btn{width:100%;margin-top:18px;padding:15px}
-.note{font-size:.82rem;color:var(--muted);margin:10px 0 0;text-align:center}
-.why{background:#f8fafc}.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.why-item{text-align:center;padding:18px}.why-item b{display:block;margin:10px 0 5px}.why-item p{margin:0;color:var(--muted);font-size:.92rem}
-.cta{background:var(--yellow);padding:40px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{margin:0;font-size:clamp(1.5rem,3vw,2.3rem)}.cta p{margin:5px 0 0}
-footer{background:#0b1220;color:#cbd5e1;padding:30px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:white;font-weight:800}.footer-small{font-size:.85rem;color:#94a3b8;margin-top:12px}
-.float-wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#16a34a;color:white;border-radius:999px;padding:13px 17px;font-weight:800;box-shadow:0 8px 25px #0003}
-@media(max-width:800px){nav{gap:12px}nav a:not(.btn){display:none}.hero-grid,.booking-wrap{grid-template-columns:1fr}.hero{padding:48px 0}.hero-visual{min-height:190px}.cards,.gallery-grid{grid-template-columns:1fr}.gallery-item{height:280px}.why-grid{grid-template-columns:1fr 1fr}.cta-inner{align-items:flex-start;flex-direction:column}}
-@media(max-width:480px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.booking-info,form{padding:22px}.brand{font-size:1rem}.nav>.btn{padding:10px 12px;font-size:.85rem}.stats{gap:18px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium local, airport and outstation car booking with Bajrang Car Service.">
+  <title>Bajrang Car Service | Premium Taxi & Car Rental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17191c;--cream:#f4f1e9;--yellow:#f3ce45;--line:#dedbd2;--muted:#707276;--green:#25d366}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:#fff}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1180px,92%);margin:auto}
+    header{height:78px;background:rgba(23,25,28,.96);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid #ffffff12}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:11px;font-family:"Manrope",sans-serif;font-size:18px;font-weight:800;letter-spacing:.2px}
+    .brand-mark{width:42px;height:42px;border:1px solid #ffffff30;border-radius:50%;display:grid;place-items:center;color:var(--yellow);font-size:20px}
+    nav{display:flex;align-items:center;gap:28px;font-size:14px}
+    nav a{opacity:.82}nav a:hover{opacity:1;color:var(--yellow)}
+    .nav-btn,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;font-weight:700;transition:.25s}
+    .nav-btn{background:var(--yellow);color:#17191c;padding:12px 19px}
+    .btn{padding:14px 23px}
+    .btn-yellow{background:var(--yellow);color:var(--ink)}
+    .btn-outline{border:1px solid #ffffff55;color:#fff}
+    .btn-dark{background:var(--ink);color:#fff}
+    .hero{min-height:650px;background:linear-gradient(90deg,#17191c 0%,#17191cf2 43%,#17191c55 75%,#17191c22 100%),url("assets/ertiga.jpg") center/cover no-repeat;color:#fff;display:flex;align-items:center}
+    .hero-copy{max-width:680px;padding:70px 0}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:var(--yellow)}
+    .eyebrow:before{content:"";width:34px;height:1px;background:var(--yellow)}
+    h1,h2,h3{font-family:"Manrope",sans-serif;margin-top:0}
+    h1{font-size:clamp(43px,6vw,76px);line-height:1.02;letter-spacing:-3px;margin:22px 0 22px;max-width:640px}
+    h1 em{font-style:normal;color:var(--yellow)}
+    .hero-copy>p{max-width:590px;font-size:18px;line-height:1.7;color:#dedede}
+    .hero-actions{display:flex;gap:12px;margin-top:30px}
+    .route-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:38px}
+    .route-line span{border:1px solid #ffffff28;border-radius:999px;padding:7px 12px;font-size:12px;color:#ddd}
+    section{padding:88px 0}
+    .section-kicker{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:#9a7b16}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}
+    .section-head h2{font-size:clamp(34px,4vw,52px);line-height:1.08;letter-spacing:-2px;margin:8px 0 0}
+    .section-head h2 em{font-style:normal;color:#b79a32}
+    .section-link{border-bottom:1px solid #bbb;padding-bottom:5px;font-weight:700;font-size:14px}
+    .services{background:var(--cream)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:#fff;border:1px solid #e4e1d8;border-radius:12px;padding:28px 26px 24px;min-height:230px;display:flex;flex-direction:column}
+    .service-num{font-family:"Manrope",sans-serif;color:#b9b7b0;font-size:13px}
+    .service-card h3{font-size:23px;margin:34px 0 8px}
+    .service-card p{color:var(--muted);line-height:1.6;margin:0 0 24px}
+    .service-card a{margin-top:auto;font-weight:700;font-size:14px}
+    .fleet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .car-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+    .car-image{height:250px;background:#f3f3f1;padding:18px;display:flex;align-items:center}
+    .car-image img{width:100%;height:100%;object-fit:contain}
+    .car-body{padding:22px}
+    .car-label{font-size:12px;color:#a1821d;text-transform:uppercase;letter-spacing:1.4px;font-weight:700}
+    .car-body h3{font-size:25px;margin:7px 0 18px}
+    .car-meta{display:flex;gap:18px;border-top:1px solid #eee;padding-top:16px;font-size:13px;color:var(--muted)}
+    .car-meta strong{color:var(--ink)}
+    .car-price{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:16px;border-top:1px solid #eee;font-size:13px}
+    .car-price strong{font-size:15px}
+    .select-car{border:0;border-radius:999px;background:var(--ink);color:#fff;padding:9px 12px;font:700 12px "DM Sans",sans-serif;cursor:pointer}
+    .booking-strip{background:var(--ink);color:#fff;padding:30px 0}
+    .booking-strip-inner{display:grid;grid-template-columns:1fr 1.7fr auto;align-items:center;gap:24px}
+    .booking-strip h2{font-size:25px;margin:0}
+    .booking-strip form{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:10px}
+    input,select,textarea{width:100%;border:1px solid #d8d5cc;border-radius:8px;padding:13px 12px;font:inherit;background:#fff;color:var(--ink)}
+    .booking-strip input{border-color:#ffffff22;background:#25272a;color:#fff}
+    .booking-strip input::placeholder{color:#aaa}
+    .routes{background:var(--cream)}
+    .route-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .destination-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .destination-card{min-height:86px;border:1px solid #dedbd2;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;font-weight:700;transition:.2s}
+    .destination-card small{display:block;color:#9a7b16;font-size:11px;text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px}
+    .destination-card span:last-child{color:#a1a09c;font-size:18px}
+    .destination-card:hover{border-color:#c4a73a;transform:translateY(-2px);box-shadow:0 8px 20px #17191c0a}
+    .route-card{height:270px;border-radius:12px;overflow:hidden;position:relative;background:#333}
+    .route-card img{width:100%;height:100%;object-fit:cover;transition:.35s}
+    .route-card:hover img{transform:scale(1.04)}
+    .route-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#17191ccf)}
+    .route-text{position:absolute;z-index:2;left:18px;right:18px;bottom:16px;color:#fff}
+    .route-text small{color:#e9dba1;text-transform:uppercase;letter-spacing:1px}
+    .route-text h3{font-size:20px;margin:5px 0 0}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+    .step{padding:32px 38px 10px 0;border-right:1px solid var(--line)}
+    .step+.step{padding-left:38px}.step:last-child{border-right:0}
+    .step-num{width:44px;height:44px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-family:"Manrope",sans-serif;font-weight:800}
+    .step h3{font-size:21px;margin:24px 0 8px}.step p{color:var(--muted);line-height:1.65}
+    .faq-wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:50px}
+    .faq-wrap h2{font-size:42px;line-height:1.1;letter-spacing:-2px}
+    details{border-bottom:1px solid var(--line);padding:20px 0}
+    summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between}
+    summary:after{content:"+";font-size:22px;font-weight:400}
+    details[open] summary:after{content:"−"}
+    details p{color:var(--muted);line-height:1.7;margin:14px 35px 0 0}
+    .cta{background:var(--yellow);padding:55px 0}
+    .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}
+    .cta h2{font-size:38px;letter-spacing:-1.5px;margin:0}.cta p{margin:7px 0 0}
+    footer{background:#111316;color:#aaa;padding:42px 0 24px}
+    .footer-row{display:flex;justify-content:space-between;gap:30px}
+    footer .brand{color:#fff}.footer-copy{border-top:1px solid #ffffff12;margin-top:32px;padding-top:18px;font-size:12px}
+    .float-wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--green);color:#fff;z-index:40;display:grid;place-items:center;font-size:25px;box-shadow:0 8px 25px #0003}
+    @media(max-width:900px){
+      nav{display:none}.hero{min-height:600px}.service-grid,.fleet-grid{grid-template-columns:1fr 1fr}.route-grid{grid-template-columns:1fr 1fr}
+      .destination-grid{grid-template-columns:1fr 1fr}
+      .booking-strip-inner{grid-template-columns:1fr}.booking-strip form{grid-template-columns:1fr 1fr}.booking-strip form .btn{grid-column:1/-1}
+      .faq-wrap{grid-template-columns:1fr}
+    }
+    @media(max-width:600px){
+      header,.nav{height:68px}.brand{font-size:15px}.brand-mark{width:38px;height:38px}.nav-btn{padding:10px 13px;font-size:13px}
+      section{padding:65px 0}.hero{min-height:590px}.hero-copy{padding:50px 0}h1{letter-spacing:-2px}.hero-copy>p{font-size:16px}
+      .hero-actions{flex-wrap:wrap}.section-head{align-items:start}.section-link{display:none}.service-grid,.fleet-grid,.route-grid,.how-grid{grid-template-columns:1fr}
+      .destination-grid{grid-template-columns:1fr}
+      .service-card{min-height:210px}.car-image{height:220px}.booking-strip form{grid-template-columns:1fr}
+      .booking-strip form .btn{grid-column:auto}.step,.step+.step{border-right:0;border-bottom:1px solid var(--line);padding:28px 0}.step:last-child{border-bottom:0}
+      .cta-inner,.footer-row{align-items:flex-start;flex-direction:column}.cta h2{font-size:30px}
+    }
+  </style>
 </head>
 <body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home"><span class="logo">🚘</span><span>BAJRANG CAR SERVICE</span></a>
-    <nav><a href="#services">Services</a><a href="#fleet">Gallery</a><a href="#booking">Book a Car</a><a href="#contact">Contact</a></nav>
-    <a class="btn btn-yellow" href="#booking">Book Now</a>
-  </div>
-</header>
-
-<main>
-<section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
-      <span class="tag">YOUR JOURNEY, OUR PRIORITY</span>
-      <h1>Travel easy.<br><span style="color:#facc15">Ride with comfort.</span></h1>
-      <p>Reliable car booking for local trips, outstation travel, airport transfers and family journeys. Tell us your trip details and book directly with Manoj.</p>
-      <div class="hero-actions">
-        <a class="btn btn-yellow" href="#booking">Book Your Ride →</a>
-        <a class="btn" style="border:1px solid #ffffff55;color:white" href="tel:+919104772737">☎ Call Manoj</a>
-      </div>
-      <div class="stats"><div><strong>Local</strong><span>City travel</span></div><div><strong>Outstation</strong><span>Long journeys</span></div><div><strong>On request</strong><span>Airport pickup</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">◆</span><span>BAJRANG CAR SERVICE</span></a>
+      <nav><a href="#services">Services</a><a href="#fleet">Our fleet</a><a href="#routes">Tours</a><a href="#how">How it works</a></nav>
+      <a class="nav-btn" href="#booking">Book a ride</a>
     </div>
-    <div class="hero-visual" aria-label="White Maruti Suzuki Ertiga car">
-      <img class="car-art" src="assets/ertiga.jpg" alt="White Maruti Suzuki Ertiga">
-    </div>
-  </div>
-</section>
-
-<section class="services" id="services">
-  <div class="container">
-    <div class="section-head"><h2>Our Car Booking Services</h2><p>Choose the ride that suits your journey. Share your requirements and we’ll confirm availability and fare.</p></div>
-    <div class="cards">
-      <article class="card"><div class="card-icon">🏙️</div><h3>Local & City Travel</h3><p>Convenient rides for shopping, meetings, family visits and everyday travel.</p></article>
-      <article class="card"><div class="card-icon">🛣️</div><h3>Outstation Trips</h3><p>Plan comfortable one-way or round-trip journeys to nearby cities and destinations.</p></article>
-      <article class="card"><div class="card-icon">✈️</div><h3>Airport Transfers</h3><p>Request pickup or drop-off for airport travel. Advance booking recommended.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="gallery" id="fleet">
-  <div class="container">
-    <div class="section-head"><h2>Our Vehicle Gallery</h2><p>Explore available car options for local and outstation travel.</p></div>
-    <div class="gallery-grid">
-      <figure class="gallery-item"><img src="assets/ertiga.jpg" alt="White Maruti Suzuki Ertiga" loading="lazy"><figcaption>Maruti Suzuki Ertiga</figcaption></figure>
-      <figure class="gallery-item"><img src="assets/dzire-white.jpg" alt="Pearl Arctic White Maruti Suzuki Dzire" loading="lazy"><figcaption>Maruti Suzuki Dzire</figcaption></figure>
-      <figure class="gallery-item"><img src="assets/car-yard.jpg" alt="White Maruti cars parked together" loading="lazy"><figcaption>Available Cars</figcaption></figure>
-      <figure class="gallery-item"><img src="assets/ertiga-white.jxl" alt="White Maruti Suzuki Ertiga" loading="lazy"><figcaption>Ertiga - White</figcaption></figure>
-      <figure class="gallery-item"><img src="assets/ertiga-tour.avif" alt="Maruti Suzuki Ertiga Tour" loading="lazy"><figcaption>Ertiga Tour</figcaption></figure>
-      <figure class="gallery-item"><img src="assets/arctic-white.avif" alt="Arctic White car colour" loading="lazy"><figcaption>Arctic White</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="booking" id="booking">
-  <div class="container">
-    <div class="section-head"><h2>Book Your Car</h2><p>Fill in the details below. Your booking request will open in WhatsApp.</p></div>
-    <div class="booking-wrap">
-      <aside class="booking-info">
-        <h2>Need a ride?<br>We’re just a call away.</h2>
-        <p>Send your trip details to Manoj. We’ll get back to you to confirm the vehicle, availability and fare.</p>
-        <div class="contact-line">Booking contact<strong>Manoj</strong><a href="tel:+919104772737">+91 91047 72737</a></div>
-        <div class="contact-line">WhatsApp booking<strong>Quick & easy</strong><a href="https://wa.me/919104772737" target="_blank" rel="noopener">Message us on WhatsApp ↗</a></div>
-      </aside>
-      <form id="bookingForm">
-        <div class="form-grid">
-          <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
-          <div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" required inputmode="tel" pattern="[0-9+\-\s]{10,15}" placeholder="Your contact number"></div>
-          <div class="field full"><label for="pickup">Pickup location *</label><input id="pickup" name="pickup" required placeholder="Where should we pick you up?"></div>
-          <div class="field full"><label for="drop">Drop location *</label><input id="drop" name="drop" required placeholder="Where are you going?"></div>
-          <div class="field"><label for="date">Travel date *</label><input id="date" name="date" type="date" required></div>
-          <div class="field"><label for="time">Pickup time *</label><input id="time" name="time" type="time" required></div>
-          <div class="field"><label for="car">Car preference</label><select id="car" name="car"><option>Any available car</option><option>Hatchback</option><option>Sedan</option><option>SUV</option><option>Tempo Traveller</option></select></div>
-          <div class="field"><label for="passengers">Passengers</label><select id="passengers" name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></div>
-          <div class="field full"><label for="trip">Trip type</label><select id="trip" name="trip"><option>One way</option><option>Round trip</option><option>Local / hourly</option><option>Airport transfer</option></select></div>
-          <div class="field full"><label for="notes">Additional details (optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Return date, luggage, special request..."></textarea></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="eyebrow">Premium car rental</span>
+          <h1>Comfortable rides, <em>every mile.</em></h1>
+          <p>Reliable local, airport and outstation car service for family trips, business travel and special journeys.</p>
+          <div class="hero-actions">
+            <a class="btn btn-yellow" href="#booking">Book your ride →</a>
+            <a class="btn btn-outline" href="tel:+919104772737">Call Meet Gadhvi</a>
+          </div>
+          <div class="route-line"><span>Jamnagar local</span><span>Airport transfer</span><span>All Gujarat cities</span><span>Diu</span></div>
         </div>
-        <button class="btn btn-yellow" type="submit">Send Booking Request on WhatsApp</button>
-        <p class="note">Your request is not confirmed until Bajrang Car Service replies.</p>
-      </form>
-    </div>
-  </div>
-</section>
+      </div>
+    </section>
 
-<section class="why">
-  <div class="container">
-    <div class="section-head"><h2>Why Book With Us?</h2><p>Simple booking and direct communication for your travel needs.</p></div>
-    <div class="why-grid">
-      <div class="why-item"><div class="card-icon">📲</div><b>Direct Booking</b><p>Connect directly with the booking contact.</p></div>
-      <div class="why-item"><div class="card-icon">🧭</div><b>Flexible Routes</b><p>Local and outstation travel requests.</p></div>
-      <div class="why-item"><div class="card-icon">🤝</div><b>Personal Support</b><p>Discuss your trip before confirmation.</p></div>
-      <div class="why-item"><div class="card-icon">🗓️</div><b>Advance Requests</b><p>Send your preferred date and time.</p></div>
-    </div>
-  </div>
-</section>
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div><span class="section-kicker">Our services</span><h2>Every kind of ride,<br><em>one trusted service</em></h2></div><a class="section-link" href="#booking">Make a booking</a></div>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-num">01</span><h3>Local taxi</h3><p>Flexible rides for shopping, meetings, errands and city travel.</p><a href="#booking">Book now →</a></article>
+          <article class="service-card"><span class="service-num">02</span><h3>Airport transfer</h3><p>Planned pickup and drop-off with advance booking for flight travel.</p><a href="#booking">Book now →</a></article>
+          <article class="service-card"><span class="service-num">03</span><h3>Outstation taxi</h3><p>Comfortable one-way or round-trip journeys across Gujarat and beyond.</p><a href="#booking">Book now →</a></article>
+        </div>
+      </div>
+    </section>
 
-<section class="cta" id="contact">
-  <div class="container cta-inner">
-    <div><h2>Ready to plan your journey?</h2><p>Call Manoj to check availability and fare.</p></div>
-    <a class="btn btn-dark" href="tel:+919104772737">☎ +91 91047 72737</a>
-  </div>
-</section>
-</main>
+    <section id="fleet">
+      <div class="container">
+        <div class="section-head"><div><span class="section-kicker">Our cabs</span><h2>Meet the <em>fleet</em></h2></div><a class="section-link" href="#booking">Check availability</a></div>
+        <div class="fleet-grid">
+          <article class="car-card"><div class="car-image"><img src="assets/crysta.jpg" alt="Toyota Innova Crysta"></div><div class="car-body"><span class="car-label">Premium MPV</span><h3>Toyota Innova Crysta</h3><div class="car-meta"><span>Seats <strong>7</strong></span><span>Status <strong>Available</strong></span></div><div class="car-price"><strong>Ask for quote</strong><button class="select-car" type="button" data-car="Toyota Innova Crysta">Choose car</button></div></div></article>
+          <article class="car-card"><div class="car-image"><img src="assets/ertiga-tour.avif" alt="Maruti Suzuki Ertiga"></div><div class="car-body"><span class="car-label">Family MPV</span><h3>Maruti Suzuki Ertiga</h3><div class="car-meta"><span>Seats <strong>7</strong></span><span>Status <strong>Available</strong></span></div><div class="car-price"><strong>Ask for quote</strong><button class="select-car" type="button" data-car="Maruti Suzuki Ertiga">Choose car</button></div></div></article>
+          <article class="car-card"><div class="car-image"><img src="assets/dzire-white.jpg" alt="Maruti Suzuki Dzire"></div><div class="car-body"><span class="car-label">Comfort sedan</span><h3>Maruti Suzuki Dzire</h3><div class="car-meta"><span>Seats <strong>4</strong></span><span>Status <strong>Available</strong></span></div><div class="car-price"><strong>Ask for quote</strong><button class="select-car" type="button" data-car="Maruti Suzuki Dzire">Choose car</button></div></div></article>
+          <article class="car-card"><div class="car-image"><img src="assets/baleno.avif" alt="Maruti Suzuki Baleno"></div><div class="car-body"><span class="car-label">Premium hatchback</span><h3>Maruti Suzuki Baleno</h3><div class="car-meta"><span>Seats <strong>5</strong></span><span>Status <strong>Available</strong></span></div><div class="car-price"><strong>Ask for quote</strong><button class="select-car" type="button" data-car="Maruti Suzuki Baleno">Choose car</button></div></div></article>
+        </div>
+      </div>
+    </section>
 
-<footer>
-  <div class="container">
-    <div class="footer-row"><div class="footer-brand">🚘 Bajrang Car Service</div><div>Bookings: Manoj · <a href="tel:+919104772737">+91 91047 72737</a></div></div>
-    <div class="footer-small">© <span id="year"></span> Bajrang Car Service. All rights reserved. · Website booking requests are subject to confirmation.</div>
-  </div>
-</footer>
-<a class="float-wa" href="https://wa.me/919104772737?text=Hello%20Manoj%2C%20I%20want%20to%20book%20a%20car." target="_blank" rel="noopener" aria-label="Book on WhatsApp">WhatsApp Booking</a>
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
-const dateInput = document.getElementById('date');
-const today = new Date();
-dateInput.min = new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
-document.getElementById('bookingForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const d = new FormData(this);
-  const msg = `🚘 *Bajrang Car Service - Booking Request*%0A%0A` +
-    `Name: ${encodeURIComponent(d.get('name'))}%0A` +
-    `Mobile: ${encodeURIComponent(d.get('phone'))}%0A` +
-    `Pickup: ${encodeURIComponent(d.get('pickup'))}%0A` +
-    `Drop: ${encodeURIComponent(d.get('drop'))}%0A` +
-    `Date: ${encodeURIComponent(d.get('date'))}%0A` +
-    `Time: ${encodeURIComponent(d.get('time'))}%0A` +
-    `Car: ${encodeURIComponent(d.get('car'))}%0A` +
-    `Passengers: ${encodeURIComponent(d.get('passengers'))}%0A` +
-    `Trip: ${encodeURIComponent(d.get('trip'))}%0A` +
-    `Details: ${encodeURIComponent(d.get('notes') || 'None')}`;
-  window.open('https://wa.me/919104772737?text=' + msg, '_blank', 'noopener');
-});
-</script>
+    <section class="booking-strip" id="booking">
+      <div class="container booking-strip-inner">
+        <h2>Need a taxi?</h2>
+        <form id="quickForm">
+          <input name="pickup" required placeholder="Pickup location" aria-label="Pickup location">
+          <input name="drop" required placeholder="Destination" aria-label="Destination">
+          <input name="date" type="date" required aria-label="Travel date">
+          <select name="car" id="selectedCar" aria-label="Choose car" required>
+            <option value="">Choose car</option>
+            <option>Toyota Innova Crysta</option>
+            <option>Maruti Suzuki Ertiga</option>
+            <option>Maruti Suzuki Dzire</option>
+            <option>Maruti Suzuki Baleno</option>
+          </select>
+          <button class="btn btn-yellow" type="submit">WhatsApp us</button>
+        </form>
+        <a class="btn btn-outline" href="tel:+919824289143">Call Mahavir Sinh Jadeja</a>
+      </div>
+    </section>
+
+    <section class="routes" id="routes">
+      <div class="container">
+        <div class="section-head"><div><span class="section-kicker">Routes from Jamnagar</span><h2>Explore Gujarat <em>& Diu</em></h2></div><a class="section-link" href="#booking">Book any destination</a></div>
+        <div class="destination-grid">
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Ahmedabad</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Amreli</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Anand</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Aravalli</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Banaskantha</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Bharuch</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Bhavnagar</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Bhuj</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Botad</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Chhota Udaipur</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Dahod</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Dang (Ahwa)</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Devbhumi Dwarka</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Diu</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Dwarka</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Gandhinagar</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Gir Somnath</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Kheda</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Kutch</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Mahisagar</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Mehsana</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Morbi</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Narmada</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Navsari</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Panchmahal</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Patan</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Porbandar</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Rajkot</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Sabarkantha</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Somnath</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Surat</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Surendranagar</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Tapi</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Vadodara</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Valsad</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Vapi</span><span>→</span></a>
+          <a class="destination-card" href="#booking"><span><small>Jamnagar to</small>Veraval</span><span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head"><div><span class="section-kicker">How it works</span><h2>Book in <em>three steps</em></h2></div></div>
+        <div class="how-grid">
+          <article class="step"><span class="step-num">1</span><h3>Call or WhatsApp us</h3><p>Share your pickup, destination and preferred travel date.</p></article>
+          <article class="step"><span class="step-num">2</span><h3>Confirm the fare</h3><p>We suggest the right vehicle and confirm availability and fare.</p></article>
+          <article class="step"><span class="step-num">3</span><h3>Travel comfortably</h3><p>Your car arrives at the pickup point for a smooth journey.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:#fff">
+      <div class="container faq-wrap">
+        <div><span class="section-kicker">FAQ</span><h2>Frequently asked questions</h2></div>
+        <div>
+          <details open><summary>How do I book a cab?</summary><p>Call or WhatsApp us, or use the booking form. We will confirm the vehicle and fare before the trip.</p></details>
+          <details><summary>Which vehicles are available?</summary><p>Our fleet includes the Toyota Innova Crysta, Maruti Suzuki Ertiga, Dzire and Baleno. Select a car to request its quote.</p></details>
+          <details><summary>Do you provide airport transfers?</summary><p>Yes. Share your flight timing and location in advance so we can plan your pickup or drop.</p></details>
+          <details><summary>Can I book an outstation trip?</summary><p>Yes. We arrange one-way and round-trip travel from Jamnagar to every Gujarat district, major Gujarat city and Diu.</p></details>
+          <details><summary>How is the fare decided?</summary><p>The fare depends on the vehicle, route and trip type. We share and confirm the full fare before travel.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner"><div><h2>Ready to hit the road?</h2><p><strong>Meet Gadhvi:</strong> <a href="tel:+919104772737">91047 72737</a><br><strong>Mahavir Sinh Jadeja:</strong> <a href="tel:+919824289143">+91 98242 89143</a></p></div><a class="btn btn-dark" href="https://wa.me/919824289143?text=Hello%2C%20I%20want%20to%20book%20a%20car." target="_blank" rel="noopener">WhatsApp Mahavir ↗</a></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container"><div class="footer-row"><a class="brand" href="#home"><span class="brand-mark">◆</span><span>BAJRANG CAR SERVICE</span></a><div><strong>Meet Gadhvi:</strong> <a href="tel:+919104772737">91047 72737</a><br><strong>Mahavir Sinh Jadeja:</strong> <a href="tel:+919824289143">+91 98242 89143</a></div></div><div class="footer-copy">© <span id="year"></span> Bajrang Car Service. All rights reserved.</div></div>
+  </footer>
+  <a class="float-wa" href="https://wa.me/919824289143?text=Hello%2C%20I%20want%20to%20book%20a%20car." target="_blank" rel="noopener" aria-label="WhatsApp booking">●</a>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const date=document.querySelector('#quickForm input[type="date"]');
+    date.min=new Date().toISOString().split('T')[0];
+    document.getElementById('quickForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const data=new FormData(e.currentTarget);
+      const message=[
+        'Bajrang Car Service - Booking Request',
+        '',
+        'Pickup: '+data.get('pickup'),
+        'Destination: '+data.get('drop'),
+        'Date: '+data.get('date'),
+        'Car: '+data.get('car')
+      ].join('\n');
+      window.open('https://wa.me/919824289143?text='+encodeURIComponent(message),'_blank','noopener');
+    });
+    document.querySelectorAll('.select-car').forEach(function(button){
+      button.addEventListener('click',function(){
+        document.getElementById('selectedCar').value=button.dataset.car;
+        document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
 </body>
 </html>
