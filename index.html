@@ -78,6 +78,7 @@
     .destination-card small{display:block;color:#9a7b16;font-size:11px;text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px}
     .destination-card span:last-child{color:#a1a09c;font-size:18px}
     .destination-card:hover{border-color:#c4a73a;transform:translateY(-2px);box-shadow:0 8px 20px #17191c0a}
+    .destination-card{cursor:pointer;border:1px solid #dedbd2}
     .route-card{height:270px;border-radius:12px;overflow:hidden;position:relative;background:#333}
     .route-card img{width:100%;height:100%;object-fit:cover;transition:.35s}
     .route-card:hover img{transform:scale(1.04)}
@@ -173,7 +174,7 @@
         <h2>Need a taxi?</h2>
         <form id="quickForm">
           <input name="pickup" required placeholder="Pickup location" aria-label="Pickup location">
-          <input name="drop" required placeholder="Destination" aria-label="Destination">
+          <input name="drop" id="quickDestination" required placeholder="Destination" aria-label="Destination">
           <input name="date" type="date" required aria-label="Travel date">
           <select name="car" id="selectedCar" aria-label="Choose car" required>
             <option value="">Choose car</option>
@@ -286,6 +287,16 @@
       button.addEventListener('click',function(){
         document.getElementById('selectedCar').value=button.dataset.car;
         document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+      });
+    });
+    document.querySelectorAll('.destination-card').forEach(function(card){
+      card.addEventListener('click',function(e){
+        e.preventDefault();
+        const label=card.querySelector('span');
+        const destination=label.textContent.replace('Jamnagar to','').trim();
+        document.getElementById('quickDestination').value=destination;
+        document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+        document.getElementById('quickDestination').focus({preventScroll:true});
       });
     });
   </script>
